@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "skills": {
+    "clonecn": {
+      "source": "hunvreus/clonecn",
+      "sourceType": "github",
+      "skillPath": "skills/clonecn/SKILL.md",
+      "computedHash": "b245f84601e96f274020d16c0d38671aee67673fc6737c1886549e357f41d8d0"
+    }
+  }
+}
